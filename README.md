@@ -6,15 +6,7 @@ YouTube puts a **Translate** link under each comment that isn't in your language
 
 The translation itself is YouTube's own. The extension only clicks YouTube's buttons, so it sends nothing to any other service.
 
-<!--
-Screenshots: save the images to docs/screenshots/ with these names, then delete this comment's opening and closing lines.
-
-| Off | On |
-| --- | --- |
-| ![Comments before turning ytTranslate on, each with its own Translate link](docs/screenshots/before.png) | ![The same comments after turning ytTranslate on, all translated](docs/screenshots/after.png) |
-
-![The ytTranslate toolbar icon showing the ON badge](docs/screenshots/toolbar-on.png)
--->
+![Turning ytTranslate on for a video with Japanese comments: scrolling down, every comment shows up in English, marked "Translated by Google"](docs/screenshots/demo.gif)
 
 ## Install
 
